@@ -19,7 +19,8 @@ Project photos are stored in `assets/logic-gates.jpeg`, `assets/hour-of-code.png
 
 1. Replace the profile and project photos in `assets/` if you want to use different images.
 2. The contact form uses `mailto:` to prepare an email to Omar; visitors need an email app configured to send it. The site does not store messages.
-3. Replace `ADD-YOUR-USERNAME/ADD-YOUR-REPOSITORY` in the footer links with the actual GitHub repository.
+3. The footer links point to [Omar’s GitHub repository](https://github.com/OmarMusa15/redesigned_webiste_omar/tree/main).
 4. Review the personal details and quote attribution before publishing.
 5. Commit meaningful development steps and push the repository to GitHub.
 6. Enable GitHub Pages for the repository and test the published link.
+
